@@ -1,0 +1,24 @@
+{
+  "rule": "lowest_cfm_min_planned_bs",
+  "subset_size": 3,
+  "selected_trials": [
+    {
+      "trial_index_1based": 2,
+      "planned_safe1": 0.6546399593353271,
+      "planned_safe2": -0.7490650415420532,
+      "hardness_score": -0.7490650415420532
+    },
+    {
+      "trial_index_1based": 3,
+      "planned_safe1": 0.020081043243408203,
+      "planned_safe2": -0.46261066198349,
+      "hardness_score": -0.46261066198349
+    },
+    {
+      "trial_index_1based": 6,
+      "planned_safe1": 0.019495248794555664,
+      "planned_safe2": 3.3972926139831543,
+      "hardness_score": 0.019495248794555664
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python/cache noise
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Large model artifacts should stay in the original SafeFlowMatcher logs.
+*.pt
+*.pth
+*.ckpt
+state_*.pt
+ema_*.pt
+
+# Local scratch
+*.pid
+*.log
+.DS_Store
+

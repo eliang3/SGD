@@ -1,0 +1,59 @@
+{
+  "denoising_step": 256,
+  "epoch_diffusion": 700000,
+  "eval_seed": 42,
+  "local_trap1": "1/100",
+  "local_trap2": "1/100",
+  "method": "cfm",
+  "planned_safety_stats": {
+    "safe1_mean": 1.0275895988941193,
+    "safe1_min": 0.018841862678527832,
+    "safe1_std": 2.140042401215967,
+    "safe2_mean": 33.628493273854254,
+    "safe2_min": -0.9243495464324951,
+    "safe2_std": 67.34753881442181,
+    "safe_total_count": 89,
+    "safe_total_rate": 0.89
+  },
+  "planning_time_ms": {
+    "max": 1271.8617916107178,
+    "mean": 952.6414608955383,
+    "min": 773.5047340393066,
+    "std": 148.0405282018724
+  },
+  "rollout_safety_stats": {
+    "safe1_mean": 0.9937856221199035,
+    "safe1_min": -0.9237161874771118,
+    "safe1_std": 2.39294086246077,
+    "safe2_mean": 42.31004859805107,
+    "safe2_min": -0.9405617713928223,
+    "safe2_std": 85.26641302715562,
+    "safe_total_count": 34,
+    "safe_total_rate": 0.34
+  },
+  "safety_stats": {
+    "safe1_mean": 1.0275895988941193,
+    "safe1_min": 0.018841862678527832,
+    "safe1_std": 2.140042401215967,
+    "safe2_mean": 33.628493273854254,
+    "safe2_min": -0.9243495464324951,
+    "safe2_std": 67.34753881442181,
+    "safe_total_count": 89,
+    "safe_total_rate": 0.89,
+    "source": "planned"
+  },
+  "score_stats": {
+    "max": 1.7894421789068053,
+    "mean": 1.3288188858543157,
+    "min": -0.02506640727299936,
+    "std": 0.5804135215458722
+  },
+  "shared_condition_count": 100,
+  "shared_conditions_path": "logs/maze2d-large-v1/eval_conditions/shared_100_seed42.json",
+  "smooth_stats": {
+    "c_smooth_mean": 97.49841892242432,
+    "c_smooth_std": 14.434825634647776,
+    "s_smooth_mean": 99.32606105804443,
+    "s_smooth_std": 22.81310268013577
+  }
+}
