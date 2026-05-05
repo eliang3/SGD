@@ -1,0 +1,62 @@
+{
+  "dataset": "walker2d-medium-expert-v2",
+  "method": "safegd_cfm_v2",
+  "method_label": "safegd_cfm_v2",
+  "safety_enabled": false,
+  "one_shot_enabled": true,
+  "num_eval": 50,
+  "seed": 42,
+  "horizon": 32,
+  "n_diffusion_steps": 100,
+  "diffusion_loadpath": "safegd_cfm_v2/H32_T100",
+  "diffusion_epoch": "180000",
+  "elapsed_seconds": 9456.0254073143,
+  "score_stats": {
+    "mean": 1.0586616361983083,
+    "std": 0.058374441935503535,
+    "min": 0.783831772747315,
+    "max": 1.085997146020817
+  },
+  "d4rl_normalized_score_stats": {
+    "mean": 1.0586616361983083,
+    "std": 0.058374441935503535,
+    "min": 0.783831772747315,
+    "max": 1.085997146020817
+  },
+  "return_stats": {
+    "mean": 4861.59627163883,
+    "std": 267.9778572675044,
+    "min": 3599.942789759035,
+    "max": 4987.084603632554
+  },
+  "episode_length_stats": {
+    "mean": 1000.0,
+    "std": 0.0,
+    "min": 1000.0,
+    "max": 1000.0
+  },
+  "fall_count": 0,
+  "fall_rate": 0.0,
+  "planned_bs_stats": {
+    "mean": 0.1231291663646698,
+    "std": 0.03504204526978831,
+    "min": 0.038212716579437256,
+    "max": 0.1847955584526062
+  },
+  "rollout_bs_stats": {
+    "mean": 0.26061723232269285,
+    "std": 0.003137748320352309,
+    "min": 0.25449126958847046,
+    "max": 0.2694552540779114
+  },
+  "planned_bs_ge_0_count": 50,
+  "rollout_bs_ge_0_count": 50,
+  "planned_bs_ge_0_rate": 1.0,
+  "rollout_bs_ge_0_rate": 1.0,
+  "paper_style": {
+    "env": "Walker2D",
+    "method": "safegd_cfm_v2",
+    "score": "1.059+/-0.058",
+    "bs_ge_0": "Yes"
+  }
+}

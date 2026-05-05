@@ -1,5 +1,7 @@
 # Results Summary
 
+This file summarizes the Maze2D-large benchmark. For Walker2D results, see `docs/WALKER2D_RESULTS.md`.
+
 ## Benchmark
 
 - Environment: `maze2d-large-v1`
@@ -53,4 +55,3 @@ This is planner-side vector-field correction, not environment action correction.
 - `ablation_cfm` and `ablation + safegd_cfm_v2` improve rollout safe rate, but lose score relative to CFM.
 
 The most defensible current story is that SafeGD v2 changes the learned planner in the intended direction, but the Maze2D shared benchmark does not yet show a large safety win.
-
